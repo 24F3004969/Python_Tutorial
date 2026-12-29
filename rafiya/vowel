@@ -1,0 +1,17 @@
+"""
+WAP to input a  letter and check if it a vowel or not
+
+input
+a
+it is vowel
+
+b
+it is consonent
+
+"""
+
+l = str(input())
+if l == "a" or l == "e" or l == "i" or l == "o" or l == "u":
+    print("The word has vowel")
+else:
+    print("The word does not have any vowel")
